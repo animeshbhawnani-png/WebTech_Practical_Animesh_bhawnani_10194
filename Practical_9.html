@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CSS Selectors Demo</title>
+  <style>
+    * { font-family: Arial;
+        color: rgb(163, 25, 53); }
+
+
+    #main-title {
+      color: #0366d6;
+    }
+
+    .highlight {
+      background: #e8f0ff;
+      padding: 5px;
+      border-radius: 5px;
+    }
+
+    .container p {
+      color: #444;
+        font-size: 14px;
+        font-weight: bold;
+    }
+
+    h3, h4 {
+      color: #1ec019;
+    }
+  </style>
+</head>
+<body>
+
+  <h2 id="main-title">CSS Selectors Example</h2>
+
+  <div class="highlight">
+    <p>This block uses a <strong>class selector</strong>.</p>
+  </div>
+
+  <div class="container">
+    <h3>Descendant Selector</h3>
+    <p>This paragraph is styled</p>
+  </div>
+
+  <h4>Group Selector Example</h4>
+  <p>Both h3 and h4 share the same color using grouping.</p>
+
+</body>
+</html>

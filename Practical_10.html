@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    *{box-sizing:border-box;font-family:Arial}
+    body{margin:0;padding:15px;background:#f2f5ff}
+
+    .card{
+      background:#fff;
+      padding:12px;
+      border-radius:6px;
+      margin-bottom:12px;
+    }
+    .grid{display:block}
+
+    @media(min-width:600px){
+      .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    }
+
+    img{width:100%;height:auto;border-radius:6px}
+  </style>
+</head>
+<body>
+  <h2>Simple Responsive Page</h2>
+
+  <div class="grid">
+    <div class="card">
+      <p>Mobile-first layout with one media query.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1503264116251-35a269479413?q=80&w=600&auto=format&fit=crop" />
+    </div>
+  </div>
+
+</body>
+</html>

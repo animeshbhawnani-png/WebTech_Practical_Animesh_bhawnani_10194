@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Short CSS Demo</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: Arial; background: #f2f6ff; padding: 20px; }
+
+    .box {
+      width: 500px;
+      padding: 25px;
+      margin: 50px 0;
+      background: #fff;
+      border: 2px solid #c56607;
+      border-radius: 8px;
+    }
+
+    .gradient {
+      width: 220px;
+      height: 150px;
+      padding: 20px;
+      margin: 15px 0;
+      border-radius: 8px;
+      color: #fff;
+      background: linear-gradient(FD135deg, #0366d6, #7c3aed);
+    }
+  </style>
+</head>
+<body>
+  
+  <h2>CSS</h2>
+
+  <div class="box">
+    <strong>Box Model</strong>
+    <p>Padding = inside space, Margin = outside space.</p>
+  </div>
+
+  <div class="box" style="background:#e8f0ff;">
+    <strong>Border & Radius</strong>
+    <p>Rounded edges + border.</p>
+  </div>
+
+  <div class="gradient">Gradient Background</div>
+
+</body>
+</html>

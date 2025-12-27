@@ -1,0 +1,30 @@
+<html>
+<head>
+    <title>Functions and Scope</title>
+</head>
+<body>
+<h3>User Defined Functions & Scope</h3>
+<script>
+    // Global variable
+    var x = 10;
+    // User-defined function
+    function showScope() {
+        var a = 5;      // function scope
+        let b = 10;     // block scope
+        const c = 15;   // block scope
+
+        document.write("Inside Function<br>");
+        document.write("a = " + a + "<br>");
+        document.write("b = " + b + "<br>");
+        document.write("c = " + c + "<br>");
+        document.write("x = " + x + "<br>");
+    }
+    // Function call
+    showScope();
+
+    document.write("<br>Outside Function<br>");
+    document.write("x = " + x);   // accessible
+</script>
+
+</body>
+</html>

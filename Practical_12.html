@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calculator</title>
+</head>
+<body>
+<h3>Basic Calculator</h3>
+
+<input type="number" id="a" placeholder="Number 1">
+<input type="number" id="b" placeholder="Number 2"><br><br>
+<button onclick="calc('+')">+</button>
+<button onclick="calc('-')">−</button>
+<button onclick="calc('*')">×</button>
+<button onclick="calc('/')">÷</button>
+
+<p id="res"></p>
+
+<script>
+function calc(op) {
+    let x = Number(a.value);
+    let y = Number(b.value);
+    let r;
+
+    if (op == '+') r = x + y;
+    else if (op == '-') r = x - y;
+    else if (op == '*') r = x * y;
+    else r = x / y;
+    res.innerHTML = "Result: " + r;
+}
+</script>
+</body>
+</html>
