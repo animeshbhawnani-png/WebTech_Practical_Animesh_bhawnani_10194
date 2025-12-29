@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Community Event Registration</title>
+    <style>
+        ul {
+            width: 300px;
+            padding: 10px;
+            background-color: #f1f8e9;
+        }
+        li {
+            padding: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h2>Community Event Participants</h2>
+    <button onclick="addParticipant()">Add Participant</button>
+    <button onclick="removeParticipant()">Remove Last Participant</button>
+    <button onclick="updateParticipant()">Update First Participant</button>
+
+    <ul id="participantList">
+        <li>Rahul</li>
+        <li>Neha</li>
+    </ul>
+
+    <script>
+        function addParticipant() {
+            let newItem = document.createElement("li");
+            newItem.innerHTML = "Amit";
+            document.getElementById("participantList")
+                    .appendChild(newItem);
+        }
+        function removeParticipant() {
+            let list = document.getElementById("participantList");
+
+            if (list.lastElementChild) {
+                list.removeChild(list.lastElementChild);
+            }
+        }
+        function updateParticipant() {
+            let list = document.getElementById("participantList");
+
+            if (list.firstElementChild) {
+                list.firstElementChild.innerHTML = "Updated: Rahul";
+            }
+        }
+    </script>
+
+</body>
+</html>

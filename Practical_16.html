@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Info – DOM Manipulation</title>
+</head>
+<body>
+    <h2 id="heading">Student Portal</h2>
+    <p class="details">
+        Click the button to load student details.
+    </p>
+
+    <button onclick="loadStudent()">Load Student Details</button>
+    <script>
+        function loadStudent() {
+            document.getElementById("heading").innerHTML =
+                "Student Information System";
+
+            document.querySelector(".details").innerHTML =
+                "Name: Animesh<br>Course: B.Tech CSE<br>Semester: 1";
+
+            document.getElementById("heading").style.color = "blue";
+        }
+    </script>
+</body>
+</html>

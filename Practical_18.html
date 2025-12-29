@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>City Help Desk</title>
+
+    <style>
+        #desk {
+            width: 250px;
+            height: 120px;
+            background-color: #cfd8dc;
+            text-align: center;
+            line-height: 120px;
+            margin-top: 20px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Smart City Help Desk</h2>
+    <button id="start">Activate Desk</button>
+    <button id="stop">Deactivate Desk</button>
+    <div id="desk">Hover for assistance</div>
+    <p id="keyInfo">Press any key to report issue...</p>
+
+    <script>
+        const desk = document.getElementById("desk");
+        const keyInfo = document.getElementById("keyInfo");
+        function helpOn() {
+            desk.style.backgroundColor = "#81c784";
+            desk.innerHTML = "Help Desk Active";
+        }
+        function helpOff() {
+            desk.style.backgroundColor = "#cfd8dc";
+            desk.innerHTML = "Help Desk Inactive";
+        }
+        document.getElementById("start").addEventListener("click", () => {
+            desk.addEventListener("mouseenter", helpOn);
+            desk.addEventListener("mouseleave", helpOff);
+        });
+        document.getElementById("stop").addEventListener("click", () => {
+            desk.removeEventListener("mouseenter", helpOn);
+            desk.removeEventListener("mouseleave", helpOff);
+        });
+        document.addEventListener("keydown", function (e) {
+            keyInfo.innerHTML = "Issue reported using key: " + e.key;
+        });
+    </script>
+</body>
+</html>

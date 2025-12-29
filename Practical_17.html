@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Course – DOM Demo</title>
+
+    <style>
+        .course-box {
+            width: 300px;
+            padding: 15px;
+            margin-top: 10px;
+            background-color: #e0f7fa;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        .active {
+            color: white;
+            background-color: #00796b;
+            padding: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h2 id="courseTitle">Web Development Course</h2>
+    <button onclick="toggleCourse()">Show / Hide Course Details</button>
+    <button onclick="toggleStatus()">Toggle Course Status</button>
+
+    <div id="courseDetails" class="course-box hidden">
+        Duration: 12 Weeks <br>
+        Mode: Online <br>
+        Level: Beginner
+    </div>
+    <script>
+        function toggleCourse() {
+            document.getElementById("courseDetails")
+                    .classList.toggle("hidden");
+        }
+        function toggleStatus() {
+            document.getElementById("courseTitle")
+                    .classList.toggle("active");
+        }
+    </script>
+</body>
+</html>
